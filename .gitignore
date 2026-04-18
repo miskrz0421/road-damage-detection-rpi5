@@ -1,0 +1,40 @@
+_TO_DELETE/
+
+# Model binaries (download separately)
+**/*.hef
+**/*.har
+**/*.onnx
+**/*.tflite
+**/*.ncnn
+
+# Logs
+**/*.log
+
+# Training artifacts
+**/runs/
+**/debug_output/
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.venv/
+venv/
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# Media
+*.mp4
+*.avi
+
+# Archives
+*.zip
+*.tar.gz
+
+# Datasets
+**/images/
+**/labels/
+
+# Rest
+**/docs

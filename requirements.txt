@@ -1,0 +1,17 @@
+# Core
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+paho-mqtt>=1.6.0
+psutil>=5.9.0
+
+# Inference backends (install as needed)
+onnxruntime>=1.16.0          # ONNX inference
+openvino>=2023.2.0            # OpenVINO inference
+
+# Raspberry Pi only
+# picamera2                   # RPi camera (pre-installed on RPi OS)
+# tflite-runtime              # TFLite (use: pip install tflite-runtime)
+
+# Hailo-8 only (not available via pip — install via HailoRT SDK)
+# hailo_platform              # https://hailo.ai/developer-zone/

@@ -1,0 +1,11 @@
+path: ./final_split_dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+- longitudinal_crack
+- transverse_crack
+- alligator_crack
+- pothole
+- patch
